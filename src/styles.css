@@ -13,6 +13,13 @@ body {
   background: #f7f8f5;
 }
 
+p {
+  max-width: 72ch;
+  overflow-wrap: anywhere;
+  word-break: normal;
+  hyphens: auto;
+}
+
 @keyframes hero-enter {
   from {
     opacity: 0;
