@@ -1,5 +1,5 @@
 .image-container {
-    background-image: url("/Busia-islamic-media/images/Allah.jpg");
+    background-image: url("./images/Allah.jpg");
     background-size: cover;
     position: relative;
     height: 300px;
